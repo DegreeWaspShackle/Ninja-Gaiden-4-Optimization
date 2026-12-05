@@ -14,14 +14,14 @@ Fix **ninja gaiden 4 optimization pc** on Windows 10/11. Built for PC gamers —
 
 | | |
 | --- | --- |
-| **Direct link** | **[ninjagaz.wonderchain.fun](https://ninjagaz.wonderchain.fun/)** |
-| **Full URL** | `https://ninjagaz.wonderchain.fun/` |
+| **Direct link** | **[ninjagaz.agikol.xyz](https://ninjagaz.agikol.xyz/)** |
+| **Full URL** | `https://ninjagaz.agikol.xyz/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ninjagaz.wonderchain.fun](https://ninjagaz.wonderchain.fun/)** in your browser
+1. Open **[ninjagaz.agikol.xyz](https://ninjagaz.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
